@@ -1,0 +1,26 @@
+{
+  "name": "chitkara-api-qualifier",
+  "version": "1.0.0",
+  "description": "Chitkara University Qualifier 1 Backend API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [
+    "chitkara",
+    "api",
+    "qualifier"
+  ],
+  "author": "Raman Garg",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
